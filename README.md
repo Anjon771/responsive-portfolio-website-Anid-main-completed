@@ -1,17 +1,20 @@
-# Responsive Portfolio Website Anid
-## [Watch it on youtube](https://youtu.be/qxxanKFR7js)
-### Responsive Portfolio Website Anid
+# Nightdesk
 
-- Responsive Portfolio Website Using HTML CSS And JavaScript
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Contains a beautiful dark theme.
-- The color of the project can be customized.
-- Custom cursor & animated shapes.
-- Slide-out projects, tabbed sections, & a copy email button.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+A portfolio for somebody who works at night. As you scroll, a desk goes from ten in the evening to sunrise. It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on a tutorial project by Bedimcode (https://youtu.be/qxxanKFR7js). The page, styles and scripts were rewritten; the images come from the original.

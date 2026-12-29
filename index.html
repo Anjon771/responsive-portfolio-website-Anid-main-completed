@@ -1,85 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightdesk | Websites made after dark</title>
+<meta name="description" content="A web maker page where a desk lights up through the night as you scroll and the site is online by morning.">
+<link rel="icon" href="img/pink.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Nightdesk</a>
+  <nav aria-label="Main"><a href="#make">One night</a><a href="#menu">Work</a><a href="#about">Who</a><a href="#find">Contact</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="neon n1" aria-hidden="true"></div><div class="neon n2" aria-hidden="true"></div>
+  <h1><span><i>Made after</i></span> <span><i>dark</i></span></h1>
+  <div class="prod"><img src="img/me.webp" alt="A smiling woman with long brown hair in a white jumper" width="751" height="933"></div>
+  <div class="say"><p>Websites, built while your phone is quiet. You sleep, and in the morning there is something to look at.</p><a class="btn" href="#menu">See the work</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><radialGradient id="led"><stop stop-color="#ff5fa2" stop-opacity=".9"/><stop offset="1" stop-color="#ff5fa2" stop-opacity="0"/></radialGradient><clipPath id="pane"><rect x="40" y="50" width="150" height="180" rx="10"/></clipPath></defs><rect id="wall" width="600" height="600" rx="28" fill="#1d1442"/><g><rect id="sky" x="40" y="50" width="150" height="180" rx="10" fill="#2a2068"/><g clip-path="url(#pane)"><circle id="moon" cx="115" cy="110" r="26" fill="#fff3c4"/><circle id="dawn" cx="115" cy="270" r="34" fill="#ffe08a"/></g><path d="M40 230H190V262H40Z" fill="#1d1442" id="sill"/><path d="M115 50V230M40 140H190" stroke="#0f0a24" stroke-width="7"/><rect x="40" y="50" width="150" height="180" rx="10" fill="none" stroke="#0f0a24" stroke-width="10"/></g><ellipse id="glow" cx="350" cy="320" rx="270" ry="210" fill="url(#led)"/><rect x="210" y="190" width="280" height="190" rx="14" fill="#0b0719"/><rect x="222" y="202" width="256" height="166" rx="6" id="scr" fill="#160f33"/><g id="code" stroke-width="9" stroke-linecap="round"><path d="M240 226H320" stroke="#ff5fa2"/><path d="M258 248H400" stroke="#7de3ff"/><path d="M258 270H350" stroke="#ffd36b"/><path d="M276 292H440" stroke="#b79bff"/><path d="M276 314H380" stroke="#7de3ff"/><path d="M258 336H330" stroke="#ff5fa2"/></g><g id="page"><rect x="222" y="202" width="256" height="166" rx="6" fill="#fff"/><rect x="222" y="202" width="256" height="70" rx="6" fill="#ff5fa2"/><path d="M242 228H340M242 248H300" stroke="#fff" stroke-width="10" stroke-linecap="round"/><rect x="242" y="290" width="62" height="58" rx="6" fill="#7de3ff"/><rect x="319" y="290" width="62" height="58" rx="6" fill="#ffd36b"/><rect x="396" y="290" width="62" height="58" rx="6" fill="#b79bff"/></g><path d="M335 380h30v46h-30ZM300 422h100v14H300Z" fill="#0b0719"/><rect x="20" y="436" width="560" height="26" rx="8" fill="#6b4aa8"/><path d="M60 462V590M540 462V590" stroke="#6b4aa8" stroke-width="18"/><path id="cone" d="M96 334L20 436H240L156 334Z" fill="#ffe08a" opacity=".5"/><path d="M126 436V340l-40-50" fill="none" stroke="#ffd36b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 340q0-42 30-42t30 42Z" fill="#ffd36b"/><g id="mug"><path d="M508 392h48v40q0 4-4 4h-40q-4 0-4-4Z" fill="#fff"/><path d="M508 402q-20 0-20 13t20 13" fill="none" stroke="#fff" stroke-width="7"/><path d="M522 378q-8-14 0-26t0-26M542 378q-8-14 0-26t0-26" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/></g></svg></div>
+  <div><h2>One night</h2><ol id="steps">
+    <li><h3>10 pm, lamp on</h3><p>The mails have stopped. Finally, some peace.</p></li>
+    <li><h3>Midnight, first lines</h3><p>The part nobody sees. It has to be tidy anyway.</p></li>
+    <li><h3>3 am, more coffee</h3><p>This is when the good idea turns up.</p></li>
+    <li><h3>6 am, online</h3><p>The sun comes up and the page is there.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Work</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive portfolio website Anid - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!-- CUSTOM CURSOR -->
-         
-         <!--==================== HOME ====================-->
-         <section class="home section">
-            
-            
-         </section>
-
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
-
-         <!--==================== PROJECTS ====================-->
-         <section class="projects section" id="projects">
-            
-         </section>
-
-         <!--==================== WORK ====================-->
-         <section class="work section">
-
-         </section>
-
-         <!--==================== SERVICES ====================-->
-         <section class="services section">
-
-         </section>
-
-         <!--==================== TESTIMONIALS ====================-->
-         <section class="testimonials section">
-
-         </section>
-
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer grid">
-         
-      </footer>
-      
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src="assets/js/scrollreveal.min.js"></script>
-
-      <!--=============== ANIME JS ===============-->
-      <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src="assets/js/swiper-bundle.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Quiet hours, loud ideas</h2><p class="rise">One person, two screens and a lamp from the flea market. You always talk to the one who does the work.</p><p class="rise">Questions get an answer in the morning. Most of them before breakfast.</p></div>
+  <div class="pic2 rise"><img src="img/me2.webp" alt="The same woman laughing" width="761" height="916" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/violet.webp" alt="A desk with a chair in violet light" width="1000" height="648" loading="lazy"></div>
+  <div><h2 class="rise">Tell me before ten</h2><p class="rise">Write what you need and send one website you like. If it reaches me before ten, I start tonight.</p><p class="rise"><a class="btn" href="#menu">Choose something</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(25vw,400px)"><span style="--i:0">N</span><span style="--i:1">i</span><span style="--i:2">g</span><span style="--i:3">h</span><span style="--i:4">t</span></p><div class="wrap foot"><p>Good morning. It is online.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your list</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Send the list</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
